@@ -1,0 +1,365 @@
+{
+  "system": {
+    "sys_user_role": true,
+    "agent_assist_recommendation": true,
+    "asmt_metric": true,
+    "asmt_signature": true,
+    "sys_atf_step_config": true,
+    "sys_atf_step": true,
+    "sys_client_extension_point": true,
+    "sys_script_client": true,
+    "dl_u_priority": true,
+    "sys_ui_extension_point": true,
+    "sys_ui_policy": true,
+    "sys_ui_script": true,
+    "connect_action": true,
+    "content_block": true,
+    "content_block_detail": true,
+    "content_block_programmatic": true,
+    "content_block_static": true,
+    "content_css": true,
+    "cxs_table_config": true,
+    "sys_relationship": true,
+    "sys_db_object": true,
+    "sys_email_client_template": true,
+    "sys_email_canned_message": true,
+    "sys_recipient_qualifier": true,
+    "sys_ui_context_menu": true,
+    "sys_embedded_help_content": true,
+    "sys_ui_list_control": true,
+    "cmn_map_page": true,
+    "cmn_schedule_page": true,
+    "sys_ui_style": true,
+    "cmn_timeline_page": true,
+    "sys_ui_macro": true,
+    "sys_ui_page": true,
+    "sysrule_view": true,
+    "sys_embedded_tour_step": true,
+    "scheduled_data_import": true,
+    "sys_ws_operation": true,
+    "sys_web_service": true,
+    "sys_transform_map": true,
+    "mid_selector_override": true,
+    "ecc_agent_capability": true,
+    "ecc_agent_capability_value_test": true,
+    "ecc_agent_property": true,
+    "ecc_agent_script_include": true,
+    "sys_script_ajax": true,
+    "process_step_approval": true,
+    "bsm_action": true,
+    "ci_identifier": true,
+    "discovery_classy": true,
+    "clone_cleanup_script": true,
+    "csm_field_map": true,
+    "csm_table_map": true,
+    "sys_declarative_action_assignment": true,
+    "diagrammer_action": true,
+    "sys_dictionary": true,
+    "discovery_port_probe": true,
+    "sys_ui_title": true,
+    "sys_transform_entry": true,
+    "sys_impex_map": true,
+    "sys_installation_exit": true,
+    "sys_ui_list_script_client": true,
+    "sys_ui_list_script_server": true,
+    "live_table_notification": true,
+    "mtg_definition": true,
+    "sys_navigator": true,
+    "sys_nav_link": true,
+    "pwd_cred_store": true,
+    "pwd_extension_type": true,
+    "discovery_probes": true,
+    "expert_panel_template": true,
+    "sysauto_query_builder": true,
+    "sysauto": true,
+    "sys_service_api": true,
+    "sysevent_email_style": true,
+    "chg_soc_style_rule_core": true,
+    "sys_listener_detail": true,
+    "sys_transform_script": true,
+    "item_option_new": true,
+    "sys_home": true,
+    "expert_panel_transition": true,
+    "expert_panel": true,
+    "expert_ui_policy": true,
+    "sys_app_module": true,
+    "sys_ui_module": true,
+    "sys_script_email": true,
+    "sysevent_email_template": true,
+    "sysevent_in_email_action": true,
+    "sysevent_email_action": true,
+    "sys_push_notif_act_script": true,
+    "sys_push_notif_msg_content": true,
+    "trigger_rule": true,
+    "sys_rest_message": true,
+    "scheduled_data_export": true,
+    "sys_soap_message_function": true,
+    "sys_soap_message": true,
+    "pa_scripts": true,
+    "pc_vendor_cat_item": true,
+    "sys_properties_category": true,
+    "metric_definition": true,
+    "sysauto_report": true,
+    "cmn_relative_duration": true,
+    "risk_conditions": true,
+    "cmn_schedule": true,
+    "sys_script": true,
+    "sys_extension_point": true,
+    "sys_script_fix": true,
+    "sys_processor": true,
+    "sysauto_script": true,
+    "sysevent_script_action": true,
+    "sys_script_include": true,
+    "sys_ui_action": true,
+    "sc_ic_aprvl_type_defn_staging": true,
+    "catalog_script_client": true,
+    "sc_cat_item": true,
+    "catalog_ui_policy": true,
+    "sc_cat_item_option": true,
+    "sc_cat_item_guide": true,
+    "sc_cat_item_producer": true,
+    "sc_ic_task_assign_defn_staging": true,
+    "user_criteria": true,
+    "sysrule_escalate": true,
+    "sp_ng_template": true,
+    "sp_instance": true,
+    "sp_search_source": true,
+    "sp_page": true,
+    "sp_portal": true,
+    "sp_css": true,
+    "sp_theme": true,
+    "sp_angular_provider": true,
+    "sp_widget": true,
+    "trend_definition": true,
+    "sys_ui_ng_action": true,
+    "sys_script_vtable": true,
+    "sn_templated_snip_note_template": true,
+    "sys_script_validator": true,
+    "sys_email_filter": true,
+    "sys_sg_data_item": true,
+    "sys_email_layout": true,
+    "sys_process_flow": true,
+    "sys_widgets": true,
+    "wf_element_activity": true,
+    "wf_activity_definition": true,
+    "wf_ui_policy": true
+  },
+  "Miscellaneous": {
+    "Field Maps": {
+      "u_submission_date": {
+        "sys_id": "0e3e5dbd83233210f1a9ad30ceaad30f",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911033624,
+        "CURRENT_LOCAL_MOD_TIME": 1773911033624
+      },
+      "u_purpose": {
+        "sys_id": "0a3e5dbd83233210f1a9ad30ceaad306",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911033894,
+        "CURRENT_LOCAL_MOD_TIME": 1773911033894
+      },
+      "u_manager_approval": {
+        "sys_id": "c63e5dbd83233210f1a9ad30ceaad30d",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911034295,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034295
+      },
+      "u_end_date": {
+        "sys_id": "c23e5dbd83233210f1a9ad30ceaad304",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911034320,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034320
+      },
+      "u_start_date": {
+        "sys_id": "8e3e5dbd83233210f1a9ad30ceaad301",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911034598,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034598
+      },
+      "u_status": {
+        "sys_id": "823e5dbd83233210f1a9ad30ceaad30b",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911034646,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034646
+      },
+      "u_destination_city": {
+        "sys_id": "8e3e113d83233210f1a9ad30ceaad3f8",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911034727,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034727
+      },
+      "u_estimated_cost": {
+        "sys_id": "4e3e5dbd83233210f1a9ad30ceaad308",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911034820,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034820
+      },
+      "u_destination_country": {
+        "sys_id": "4a3e1dbd83233210f1a9ad30ceaad3ff",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911034838,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034838
+      },
+      "u_employee_name": {
+        "sys_id": "423e113d83233210f1a9ad30ceaad3f5",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911034860,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034860
+      }
+    },
+    "Dictionary Entries": {
+      "End date": {
+        "sys_id": "1d3e1dbd83233210f1a9ad30ceaad325",
+        "sys_updated_on": "2026-03-11 10:01:51",
+        "SERVER_MOD_TIME": 1773219711000,
+        "LOCAL_MOD_TIME": 1773911033642,
+        "CURRENT_LOCAL_MOD_TIME": 1773911033642
+      },
+      "Status": {
+        "sys_id": "153e1dbd83233210f1a9ad30ceaad32e",
+        "sys_updated_on": "2026-03-11 10:01:52",
+        "SERVER_MOD_TIME": 1773219712000,
+        "LOCAL_MOD_TIME": 1773911033843,
+        "CURRENT_LOCAL_MOD_TIME": 1773911033843
+      },
+      "Number": {
+        "sys_id": "113e1dbd83233210f1a9ad30ceaad32a",
+        "sys_updated_on": "2026-03-11 10:01:51",
+        "SERVER_MOD_TIME": 1773219711000,
+        "LOCAL_MOD_TIME": 1773911033870,
+        "CURRENT_LOCAL_MOD_TIME": 1773911033870
+      },
+      "Start date": {
+        "sys_id": "193e1dbd83233210f1a9ad30ceaad321",
+        "sys_updated_on": "2026-03-11 10:01:51",
+        "SERVER_MOD_TIME": 1773219711000,
+        "LOCAL_MOD_TIME": 1773911033919,
+        "CURRENT_LOCAL_MOD_TIME": 1773911033919
+      },
+      "Employee name": {
+        "sys_id": "153e1dbd83233210f1a9ad30ceaad33f",
+        "sys_updated_on": "2026-03-11 10:01:51",
+        "SERVER_MOD_TIME": 1773219711000,
+        "LOCAL_MOD_TIME": 1773911034190,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034190
+      },
+      "Destination country": {
+        "sys_id": "193e1dbd83233210f1a9ad30ceaad343",
+        "sys_updated_on": "2026-03-11 10:01:51",
+        "SERVER_MOD_TIME": 1773219711000,
+        "LOCAL_MOD_TIME": 1773911034210,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034210
+      },
+      "Submission Date": {
+        "sys_id": "113e1dbd83233210f1a9ad30ceaad33b",
+        "sys_updated_on": "2026-03-11 10:01:51",
+        "SERVER_MOD_TIME": 1773219711000,
+        "LOCAL_MOD_TIME": 1773911034231,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034231
+      },
+      "Destination city": {
+        "sys_id": "193e1dbd83233210f1a9ad30ceaad332",
+        "sys_updated_on": "2026-03-11 10:01:51",
+        "SERVER_MOD_TIME": 1773219711000,
+        "LOCAL_MOD_TIME": 1773911034252,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034252
+      },
+      "x_22750_travel_travel_request": {
+        "sys_id": "f43ed9bd83233210f1a9ad30ceaad3a7",
+        "sys_updated_on": "2026-03-11 10:01:49",
+        "SERVER_MOD_TIME": 1773219709000,
+        "LOCAL_MOD_TIME": 1773911034271,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034271
+      },
+      "Manager approval": {
+        "sys_id": "c13e1dbd83233210f1a9ad30ceaad311",
+        "sys_updated_on": "2026-03-11 10:01:53",
+        "SERVER_MOD_TIME": 1773219713000,
+        "LOCAL_MOD_TIME": 1773911034341,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034341
+      },
+      "Class": {
+        "sys_id": "b43ed9bd83233210f1a9ad30ceaad3d9",
+        "sys_updated_on": "2026-03-11 10:01:50",
+        "SERVER_MOD_TIME": 1773219710000,
+        "LOCAL_MOD_TIME": 1773911034408,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034408
+      },
+      "Purpose": {
+        "sys_id": "1d3e1dbd83233210f1a9ad30ceaad347",
+        "sys_updated_on": "2026-03-11 10:01:51",
+        "SERVER_MOD_TIME": 1773219711000,
+        "LOCAL_MOD_TIME": 1773911034760,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034760
+      },
+      "Estimated cost": {
+        "sys_id": "1d3e1dbd83233210f1a9ad30ceaad336",
+        "sys_updated_on": "2026-03-11 10:01:51",
+        "SERVER_MOD_TIME": 1773219711000,
+        "LOCAL_MOD_TIME": 1773911034804,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034804
+      }
+    },
+    "Variables": {
+      "End date": {
+        "sys_id": "a84fd53183633210f1a9ad30ceaad3e1",
+        "sys_updated_on": "2026-03-11 10:06:46",
+        "SERVER_MOD_TIME": 1773220006000,
+        "LOCAL_MOD_TIME": 1773911034582,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034582
+      },
+      "Start date": {
+        "sys_id": "840f59fd83233210f1a9ad30ceaad3c4",
+        "sys_updated_on": "2026-03-11 10:06:24",
+        "SERVER_MOD_TIME": 1773219984000,
+        "LOCAL_MOD_TIME": 1773911034780,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034780
+      }
+    }
+  },
+  "Data Model": {
+    "Tables": {
+      "Travel Request": {
+        "sys_id": "7c3ed9bd83233210f1a9ad30ceaad3a5"
+      }
+    }
+  },
+  "Inbound Integrations": {
+    "Table Transform Maps": {
+      "x_22750_travel_travel_request_transform_map": {
+        "sys_id": "b53e113d83233210f1a9ad30ceaad3f1",
+        "sys_updated_on": "2026-03-11 10:01:54",
+        "SERVER_MOD_TIME": 1773219714000,
+        "LOCAL_MOD_TIME": 1773911034386,
+        "CURRENT_LOCAL_MOD_TIME": 1773911034386
+      }
+    }
+  },
+  "Service Catalog": {
+    "Record Producers": {
+      "Travel requests": {
+        "sys_id": "bb9e19fd83233210f1a9ad30ceaad3d2"
+      }
+    }
+  },
+  "Access Control": {
+    "Roles": {
+      "x_22750_travel.admin": {
+        "sys_id": "e63d557d83233210f1a9ad30ceaad3a4"
+      },
+      "x_22750_travel.user": {
+        "sys_id": "ee3d557d83233210f1a9ad30ceaad3a9"
+      }
+    }
+  }
+}
